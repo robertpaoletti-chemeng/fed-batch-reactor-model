@@ -1,0 +1,7 @@
+water_mol,water_ppm_in_solvent,effective_equivalents,pass_fraction,meets_target,IPC_not_reached,impurity_over_limit,cooling_capacity_short
+0.0,0.0,1.05,1.0,True,0,0,0
+1.0,38.740269235731795,1.04,1.0,True,0,0,0
+1.5,58.110403853597695,1.0350000000000001,0.996,True,4,0,0
+2.0,77.48053847146359,1.03,0.983,False,17,0,0
+3.0,116.22080770719539,1.02,0.917,False,83,0,0
+5.0,193.70134617865898,1.0,0.358,False,642,0,0

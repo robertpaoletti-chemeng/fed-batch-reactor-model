@@ -1,0 +1,3 @@
+feed_min,change_percent,pass_fraction,IPC_not_reached,impurity_over_limit,cooling_capacity_short
+270.0,-10.0,0.997,0,3,0
+330.0,10.0,1.0,0,0,0

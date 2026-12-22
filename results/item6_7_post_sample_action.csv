@@ -1,0 +1,5 @@
+post_sample_T_C,action,ramp_min,pass_fraction_on_time,cooling_capacity_short,CB_at_quench_p99,max_QC_delay_h_at_target,pass_if_QC_late_0h,pass_if_QC_late_0.5h,pass_if_QC_late_1h,pass_if_QC_late_2h,pass_if_QC_late_3h,pass_if_QC_late_4h,pass_if_QC_late_6h,pass_if_QC_late_8h
+22.0,hold at set-point,0.0,1.0,0,1.4257605405083214,1,1.0,0.997,0.995,0.983,0.955,0.89,0.698,0.518
+20.0,lower set-point to 20 C over 30 min,30.0,1.0,0,1.3385651054214904,2,1.0,1.0,0.997,0.993,0.982,0.963,0.863,0.707
+19.0,lower set-point to 19 C over 90 min,90.0,0.999,1,1.3304304133242675,2,0.999,0.999,0.998,0.993,0.985,0.971,0.9,0.777
+18.0,lower set-point to 18 C over 120 min,120.0,0.964,36,1.3219863193952481,,0.964,0.964,0.963,0.959,0.955,0.945,0.904,0.813
