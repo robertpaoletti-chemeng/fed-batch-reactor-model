@@ -7,7 +7,7 @@ Python model of a fed-batch reactor making 56 kg of a drug intermediate by a bas
 | | |
 |---|---|
 | **Recipe** | 22 °C, 1.05 equivalents of sodium ethoxide, fed over 300 minutes |
-| **Reactor** | 630 L glass-lined vessel, 58% full at the end of the feed |
+| **Reactor** | AE630 glass-lined vessel, filled to 58% of its 912 L maximum |
 | **Robustness** | 1,000 of 1,000 simulated batches met the purity and temperature limits |
 | **Safety** | Cooling failure at half feed peaks at 29 °C, against a 35 °C limit |
 | **Campaign** | About 45 days, inside the 60-day window |
