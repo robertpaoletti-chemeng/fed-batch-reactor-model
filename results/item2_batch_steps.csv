@@ -1,0 +1,14 @@
+step,minutes,equipment
+Line checks and set-up,30.0,reactor
+Charge 400 L solvent,40.0,reactor
+Charge 22 kg A and dissolve,60.0,reactor
+Cool charge 25 -> 22 C,9.628417260305206,reactor
+NaOEt feed,300.0,reactor
+Hold to IPC sample,130.0,reactor
+Hold for QC result,105.0,reactor
+Quench (neutralise base),30.0,reactor
+Transfer to isolation,53.13376611221023,reactor
+Reactor routine clean,285.0,reactor
+Separation,240.0,isolation
+Washing,60.0,isolation
+Drying and handling,510.0,isolation

@@ -1,0 +1,8 @@
+activity,working_days,basis
+"Raw material receipt and release testing (A, NaOEt, NMP, ethanol incl. Karl Fischer water)",5.0,ICH Q7 section 7.3 requires incoming materials to be tested before use [R9]
+Qualification check of the AE630 and isolation equipment,5.0,About 5 days for installation verification after mechanical completion [R18]; ICH Q7 section 12.3 [R9]
+Initial clean and cleaning verification results,2.33,8 h clean plus 2 days for analysis of cleaning samples (planning allowance); cleaning must be verified [R10]
+"Production batches, reaction and isolation (serial)",6.433202025599012,Batch steps from campaign_plan(); 24 h operation on working days
+Investigation of one failed batch before the contingency batch,5.0,Deviation investigation required by ICH Q7 section 2.5 [R9]; duration assumed
+Final clean and cleaning validation analysis,3.33,"8 h clean plus 3 days analysis; C is genotoxic, so residues are held to a low limit [R11]"
+Release testing of the last batch,5.0,ICH Q7 section 11 requires each batch to be tested and released [R9]; duration assumed
