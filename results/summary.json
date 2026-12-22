@@ -1,0 +1,1677 @@
+{
+  "recipe": {
+    "T_C": 22.0,
+    "equivalents": 1.05,
+    "feed_min": 300.0,
+    "sample_min": 430.0,
+    "feed_T_C": 25.0,
+    "qc_turnaround_min": 105.0,
+    "quench_min": 30.0
+  },
+  "recipe_times": {
+    "qc_result_min": 535.0,
+    "quench_complete_min": 565.0
+  },
+  "selection": {
+    "rule": "(1) at least 99 % of the screen draws pass at the chosen sample time with design-basis variation; (2) the nominal reaction-driven peak after an undetected cooling failure is at most 35 C; (3) the highest pass fraction under stressed variation (2 % concentration SD, 2 C temperature SD), which measures robustness; (4) exact ties are broken by the larger cooling margin (1st percentile), then by the earlier sample time. The selected recipe is then checked with fresh draws and against property, utility, water and Keq-convention sensitivities.",
+    "chosen_screen_row": {
+      "T_C": 22.0,
+      "equivalents": 1.05,
+      "feed_min": 300.0,
+      "draws": 200,
+      "earliest_sample_design_min": 380.0,
+      "best_sample_design_min": 390.0,
+      "best_pass_design": 1.0,
+      "robust_sample_min": 430.0,
+      "stressed_pass_at_robust_sample": 0.96,
+      "design_pass_at_robust_sample": 1.0,
+      "feasible": true,
+      "cooling_shortfall_draws_design": 0,
+      "cooling_margin_p01_kW": 1.2241385729472032
+    },
+    "screen_draws": 200,
+    "top_feasible": [
+      {
+        "T_C": 22.0,
+        "equivalents": 1.05,
+        "feed_min": 300.0,
+        "draws": 200,
+        "earliest_sample_design_min": 380.0,
+        "best_sample_design_min": 390.0,
+        "best_pass_design": 1.0,
+        "robust_sample_min": 430.0,
+        "stressed_pass_at_robust_sample": 0.96,
+        "design_pass_at_robust_sample": 1.0,
+        "feasible": true,
+        "cooling_shortfall_draws_design": 0,
+        "cooling_margin_p01_kW": 1.2241385729472032
+      },
+      {
+        "T_C": 22.0,
+        "equivalents": 1.05,
+        "feed_min": 240.0,
+        "draws": 200,
+        "earliest_sample_design_min": 320.0,
+        "best_sample_design_min": 330.0,
+        "best_pass_design": 1.0,
+        "robust_sample_min": 370.0,
+        "stressed_pass_at_robust_sample": 0.955,
+        "design_pass_at_robust_sample": 1.0,
+        "feasible": true,
+        "cooling_shortfall_draws_design": 0,
+        "cooling_margin_p01_kW": 0.9362552148356437
+      },
+      {
+        "T_C": 23.0,
+        "equivalents": 1.05,
+        "feed_min": 300.0,
+        "draws": 200,
+        "earliest_sample_design_min": 370.0,
+        "best_sample_design_min": 380.0,
+        "best_pass_design": 1.0,
+        "robust_sample_min": 390.0,
+        "stressed_pass_at_robust_sample": 0.95,
+        "design_pass_at_robust_sample": 1.0,
+        "feasible": true,
+        "cooling_shortfall_draws_design": 0,
+        "cooling_margin_p01_kW": 1.7133725110181257
+      },
+      {
+        "T_C": 23.0,
+        "equivalents": 1.05,
+        "feed_min": 240.0,
+        "draws": 200,
+        "earliest_sample_design_min": 310.0,
+        "best_sample_design_min": 320.0,
+        "best_pass_design": 1.0,
+        "robust_sample_min": 330.0,
+        "stressed_pass_at_robust_sample": 0.945,
+        "design_pass_at_robust_sample": 1.0,
+        "feasible": true,
+        "cooling_shortfall_draws_design": 0,
+        "cooling_margin_p01_kW": 1.427587416355398
+      },
+      {
+        "T_C": 23.0,
+        "equivalents": 1.05,
+        "feed_min": 180.0,
+        "draws": 200,
+        "earliest_sample_design_min": 260.0,
+        "best_sample_design_min": 270.0,
+        "best_pass_design": 1.0,
+        "robust_sample_min": 280.0,
+        "stressed_pass_at_robust_sample": 0.94,
+        "design_pass_at_robust_sample": 1.0,
+        "feasible": true,
+        "cooling_shortfall_draws_design": 0,
+        "cooling_margin_p01_kW": 0.9101434572337916
+      },
+      {
+        "T_C": 22.0,
+        "equivalents": 1.025,
+        "feed_min": 240.0,
+        "draws": 200,
+        "earliest_sample_design_min": 390.0,
+        "best_sample_design_min": 460.0,
+        "best_pass_design": 1.0,
+        "robust_sample_min": 410.0,
+        "stressed_pass_at_robust_sample": 0.94,
+        "design_pass_at_robust_sample": 0.99,
+        "feasible": true,
+        "cooling_shortfall_draws_design": 0,
+        "cooling_margin_p01_kW": 0.9699481241503973
+      },
+      {
+        "T_C": 21.0,
+        "equivalents": 1.05,
+        "feed_min": 300.0,
+        "draws": 200,
+        "earliest_sample_design_min": 390.0,
+        "best_sample_design_min": 390.0,
+        "best_pass_design": 1.0,
+        "robust_sample_min": 400.0,
+        "stressed_pass_at_robust_sample": 0.94,
+        "design_pass_at_robust_sample": 1.0,
+        "feasible": true,
+        "cooling_shortfall_draws_design": 0,
+        "cooling_margin_p01_kW": 0.7342517704481223
+      },
+      {
+        "T_C": 22.0,
+        "equivalents": 1.025,
+        "feed_min": 300.0,
+        "draws": 200,
+        "earliest_sample_design_min": 450.0,
+        "best_sample_design_min": 510.0,
+        "best_pass_design": 1.0,
+        "robust_sample_min": 470.0,
+        "stressed_pass_at_robust_sample": 0.94,
+        "design_pass_at_robust_sample": 0.995,
+        "feasible": true,
+        "cooling_shortfall_draws_design": 0,
+        "cooling_margin_p01_kW": 1.2512483809891293
+      },
+      {
+        "T_C": 23.0,
+        "equivalents": 1.025,
+        "feed_min": 300.0,
+        "draws": 200,
+        "earliest_sample_design_min": 440.0,
+        "best_sample_design_min": 500.0,
+        "best_pass_design": 1.0,
+        "robust_sample_min": 460.0,
+        "stressed_pass_at_robust_sample": 0.94,
+        "design_pass_at_robust_sample": 0.995,
+        "feasible": true,
+        "cooling_shortfall_draws_design": 0,
+        "cooling_margin_p01_kW": 1.740498530731607
+      },
+      {
+        "T_C": 23.0,
+        "equivalents": 1.025,
+        "feed_min": 240.0,
+        "draws": 200,
+        "earliest_sample_design_min": 380.0,
+        "best_sample_design_min": 450.0,
+        "best_pass_design": 1.0,
+        "robust_sample_min": 410.0,
+        "stressed_pass_at_robust_sample": 0.935,
+        "design_pass_at_robust_sample": 0.995,
+        "feasible": true,
+        "cooling_shortfall_draws_design": 0,
+        "cooling_margin_p01_kW": 1.4613282586656597
+      }
+    ],
+    "confirmation_attempts": [
+      {
+        "recipe": {
+          "T_C": 22.0,
+          "equivalents": 1.05,
+          "feed_min": 300.0,
+          "sample_min": 430.0,
+          "feed_T_C": 25.0,
+          "qc_turnaround_min": 105.0,
+          "quench_min": 30.0
+        },
+        "draws": 1000,
+        "seed": 20261111,
+        "passes": 1000,
+        "pass_fraction": 1.0,
+        "wilson95_low": 0.996173241514445,
+        "wilson95_high": 1.0,
+        "meets_target": true,
+        "IPC_not_reached": 0,
+        "impurity_over_limit": 0,
+        "cooling_capacity_short": 0
+      }
+    ]
+  },
+  "acceptance": {
+    "pass_target": 0.99,
+    "design_sigma_conc": 0.01,
+    "design_sigma_T_C": 1.0,
+    "kinetic_cv": 0.15,
+    "ipc_basis": "A + A-salt <= 1 % of initial A at the sample",
+    "impurity_basis": "C:B < 1.75 mol % when the quench is complete",
+    "cooling_basis": "15 C jacket can hold the set-point throughout"
+  },
+  "item4b_min_T_capacity": {
+    "120.0": 21.0,
+    "180.0": 20.0,
+    "240.0": 19.0,
+    "300.0": 18.0,
+    "360.0": 18.0
+  },
+  "item4_window": {
+    "IPC_reached_min": 330.9151821855866,
+    "impurity_limit_reached_min": 1034.9488026740944,
+    "window_min": 704.0336204885077,
+    "cooling_margin_min_kW": 2.1455043432031973,
+    "max_required_cooling_kW": 1.2354188453835577,
+    "ipc_at_sample": 0.05147940497295703,
+    "free_A_at_sample": 0.049784896631905606,
+    "CB_at_QC": 0.7830741151241801,
+    "CB_at_quench": 0.8479763962120461,
+    "B_at_quench": 99.15775932486775,
+    "NaOEt_at_quench": 4.160529034710956,
+    "A_salt_at_quench": 4.285224604238067e-05,
+    "C_at_quench": 0.8408343940876277
+  },
+  "item4_key_times": [
+    {
+      "event": "start of feed",
+      "time_min": 0.0,
+      "T_C": 22.0,
+      "volume_L": 423.6548965635887,
+      "A_mol": 100.0,
+      "A_mol_L": 0.23604117599285307,
+      "A_salt_mol": 0.0,
+      "A_salt_mol_L": 0.0,
+      "B_mol": 0.0,
+      "B_mol_L": 0.0,
+      "C_salt_mol": 0.0,
+      "C_salt_mol_L": 0.0,
+      "NaOEt_mol": 0.0,
+      "NaOEt_mol_L": 0.0,
+      "EtOH_mol": 2729.504189853184,
+      "EtOH_mol_L": 6.442753788503652,
+      "NaCl_mol": 0.0,
+      "NaCl_mol_L": 0.0,
+      "IPC_A_plus_salt_percent": 100.0,
+      "C_to_B_mol_percent": 0.0
+    },
+    {
+      "event": "end of feed",
+      "time_min": 300.0,
+      "T_C": 22.0,
+      "volume_L": 531.3376611221023,
+      "A_mol": 3.2358233868332205,
+      "A_mol_L": 0.006089956770614878,
+      "A_salt_mol": 0.19666238632566715,
+      "A_salt_mol_L": 0.00037012694697821126,
+      "B_mol": 96.36955879579043,
+      "B_mol_L": 0.18137159446268677,
+      "C_salt_mol": 0.19795543105068647,
+      "C_salt_mol_L": 0.00037256051195888406,
+      "NaOEt_mol": 8.03786795578253,
+      "NaOEt_mol_L": 0.015127608193267925,
+      "EtOH_mol": 3508.644413929647,
+      "EtOH_mol_L": 6.603417507654053,
+      "NaCl_mol": 96.56751422684111,
+      "NaCl_mol_L": 0.18174415497464563,
+      "IPC_A_plus_salt_percent": 3.432485773158888,
+      "C_to_B_mol_percent": 0.20541282280866213
+    },
+    {
+      "event": "IPC sample",
+      "time_min": 430.0,
+      "T_C": 22.0,
+      "volume_L": 531.3376611221023,
+      "A_mol": 0.04978482964703415,
+      "A_mol_L": 9.369715962142859e-05,
+      "A_salt_mol": 0.001694553487613021,
+      "A_salt_mol_L": 3.1892214905948663e-06,
+      "B_mol": 99.40400593814954,
+      "B_mol_L": 0.18708255260548212,
+      "C_salt_mol": 0.5445146787158164,
+      "C_salt_mol_L": 0.0010247997056445919,
+      "NaOEt_mol": 4.505270150931222,
+      "NaOEt_mol_L": 0.008479109388588781,
+      "EtOH_mol": 3511.8304524868327,
+      "EtOH_mol_L": 6.609413767265046,
+      "NaCl_mol": 99.94852061686535,
+      "NaCl_mol_L": 0.1881073523111267,
+      "IPC_A_plus_salt_percent": 0.05147938313464717,
+      "C_to_B_mol_percent": 0.5477794114802783
+    },
+    {
+      "event": "QC result",
+      "time_min": 535.0,
+      "T_C": 20.0,
+      "volume_L": 531.3376611221023,
+      "A_mol": 0.0038430135653054025,
+      "A_mol_L": 7.232714423422494e-06,
+      "A_salt_mol": 0.00014291960265972782,
+      "A_salt_mol_L": 2.6898075012771334e-07,
+      "B_mol": 99.26147062803484,
+      "B_mol_L": 0.18681429511021314,
+      "C_salt_mol": 0.7345434387971864,
+      "C_salt_mol_L": 0.0013824418868520353,
+      "NaOEt_mol": 4.269299574768115,
+      "NaOEt_mol_L": 0.008035002762183316,
+      "EtOH_mol": 3511.8763943029144,
+      "EtOH_mol_L": 6.6095002317102445,
+      "NaCl_mol": 99.99601406683203,
+      "NaCl_mol_L": 0.18819673699706518,
+      "IPC_A_plus_salt_percent": 0.00398593316796513,
+      "C_to_B_mol_percent": 0.7400086198095539
+    },
+    {
+      "event": "quench complete",
+      "time_min": 565.0,
+      "T_C": 20.0,
+      "volume_L": 531.3376611221023,
+      "A_mol": 0.0019151597598365644,
+      "A_mol_L": 3.6044118457405137e-06,
+      "A_salt_mol": 7.034612486948043e-05,
+      "A_salt_mol_L": 1.3239438876009726e-07,
+      "B_mol": 99.21283109280041,
+      "B_mol_L": 0.18672275344322173,
+      "C_salt_mol": 0.7851834013148887,
+      "C_salt_mol_L": 0.001477748442782512,
+      "NaOEt_mol": 4.2167317584449435,
+      "NaOEt_mol_L": 0.007936067903675157,
+      "EtOH_mol": 3511.87832215672,
+      "EtOH_mol_L": 6.609503860012822,
+      "NaCl_mol": 99.9980144941153,
+      "NaCl_mol_L": 0.18820050188600423,
+      "IPC_A_plus_salt_percent": 0.001985505884706045,
+      "C_to_B_mol_percent": 0.7914131596350215
+    }
+  ],
+  "item4b_effect_of_equivalents": [
+    {
+      "equivalents": 1.0,
+      "IPC_reached_min": 460.25940471391937,
+      "impurity_limit_min": Infinity,
+      "window_min": Infinity
+    },
+    {
+      "equivalents": 1.025,
+      "IPC_reached_min": 357.36553978235594,
+      "impurity_limit_min": 2379.2602495981937,
+      "window_min": 2021.8947098158378
+    },
+    {
+      "equivalents": 1.05,
+      "IPC_reached_min": 330.91513548824884,
+      "impurity_limit_min": 1034.9491030125153,
+      "window_min": 704.0339675242665
+    },
+    {
+      "equivalents": 1.075,
+      "IPC_reached_min": 316.89115512677665,
+      "impurity_limit_min": 747.680700792253,
+      "window_min": 430.78954566547634
+    },
+    {
+      "equivalents": 1.1,
+      "IPC_reached_min": 307.5318957239071,
+      "impurity_limit_min": 618.2531560436544,
+      "window_min": 310.7212603197473
+    },
+    {
+      "equivalents": 1.125,
+      "IPC_reached_min": 300.4685203192839,
+      "impurity_limit_min": 543.5976195296871,
+      "window_min": 243.12909921040318
+    },
+    {
+      "equivalents": 1.15,
+      "IPC_reached_min": 300.0,
+      "impurity_limit_min": 494.51916983780774,
+      "window_min": 194.51916983780774
+    },
+    {
+      "equivalents": 1.175,
+      "IPC_reached_min": 300.0,
+      "impurity_limit_min": 459.4895135786999,
+      "window_min": 159.48951357869993
+    },
+    {
+      "equivalents": 1.2,
+      "IPC_reached_min": 300.0,
+      "impurity_limit_min": 433.0244070585218,
+      "window_min": 133.02440705852177
+    }
+  ],
+  "item4b_effect_of_temperature": [
+    {
+      "T_C": 14.0,
+      "IPC_reached_min": 365.78876464275254,
+      "impurity_limit_min": 2410.936204957366,
+      "window_min": 2045.1474403146135,
+      "cooling_margin_kW": -1.8160503469368572
+    },
+    {
+      "T_C": 15.0,
+      "IPC_reached_min": 359.85462452558113,
+      "impurity_limit_min": 2147.9740814869633,
+      "window_min": 1788.1194569613822,
+      "cooling_margin_kW": -1.3046816901084033
+    },
+    {
+      "T_C": 16.0,
+      "IPC_reached_min": 354.47573951844953,
+      "impurity_limit_min": 1918.476730001928,
+      "window_min": 1564.0009904834785,
+      "cooling_margin_kW": -0.8075430370955686
+    },
+    {
+      "T_C": 17.0,
+      "IPC_reached_min": 349.5880412475213,
+      "impurity_limit_min": 1718.0315746184,
+      "window_min": 1368.4435333708789,
+      "cooling_margin_kW": -0.31280881319418163
+    },
+    {
+      "T_C": 18.0,
+      "IPC_reached_min": 345.13890995678116,
+      "impurity_limit_min": 1542.830144281376,
+      "window_min": 1197.691234324595,
+      "cooling_margin_kW": 0.18048308161046078
+    },
+    {
+      "T_C": 19.0,
+      "IPC_reached_min": 341.08547644976926,
+      "impurity_limit_min": 1389.5811238551187,
+      "window_min": 1048.4956474053495,
+      "cooling_margin_kW": 0.6727628619408035
+    },
+    {
+      "T_C": 20.0,
+      "IPC_reached_min": 337.38983426007496,
+      "impurity_limit_min": 1255.4387497541163,
+      "window_min": 918.0489154940414,
+      "cooling_margin_kW": 1.1642526304951346
+    },
+    {
+      "T_C": 21.0,
+      "IPC_reached_min": 334.00587805522673,
+      "impurity_limit_min": 1137.9393443129957,
+      "window_min": 803.9334662577689,
+      "cooling_margin_kW": 1.6550460223289438
+    },
+    {
+      "T_C": 22.0,
+      "IPC_reached_min": 330.91513548824884,
+      "impurity_limit_min": 1034.9491030125153,
+      "window_min": 704.0339675242665,
+      "cooling_margin_kW": 2.1455044334716105
+    },
+    {
+      "T_C": 23.0,
+      "IPC_reached_min": 328.0828308429777,
+      "impurity_limit_min": 944.6174823789355,
+      "window_min": 616.5346515359578,
+      "cooling_margin_kW": 2.6354582428195688
+    },
+    {
+      "T_C": 24.0,
+      "IPC_reached_min": 325.4900400874922,
+      "impurity_limit_min": 865.3385205493252,
+      "window_min": 539.8484804618329,
+      "cooling_margin_kW": 3.125142966334292
+    },
+    {
+      "T_C": 25.0,
+      "IPC_reached_min": 323.1032881288678,
+      "impurity_limit_min": 795.7174938934459,
+      "window_min": 472.61420576457806,
+      "cooling_margin_kW": 3.6146640585536316
+    },
+    {
+      "T_C": 26.0,
+      "IPC_reached_min": 320.914156480581,
+      "impurity_limit_min": 734.5419968430905,
+      "window_min": 413.62784036250946,
+      "cooling_margin_kW": 4.103834118233409
+    }
+  ],
+  "item4_window_constant_Keq": {
+    "IPC_reached_min": 341.8099260681196,
+    "impurity_limit_reached_min": 1016.1586123622236,
+    "window_min": 674.348686294104,
+    "cooling_margin_min_kW": 2.149901428649456,
+    "max_required_cooling_kW": 1.2338240454162703,
+    "ipc_at_sample": 0.11305245312189745,
+    "free_A_at_sample": 0.10998990351664105,
+    "CB_at_QC": 0.8236823922469306,
+    "CB_at_quench": 0.8880591897294864,
+    "B_at_quench": 99.11381847387212,
+    "NaOEt_at_quench": 4.125654426110488,
+    "A_salt_at_quench": 0.00014835351935675405,
+    "C_at_quench": 0.8801893732490227
+  },
+  "item5_confirmation": {
+    "draws": 1000,
+    "seed": 20261111,
+    "passes": 1000,
+    "pass_fraction": 1.0,
+    "wilson95_low": 0.996173241514445,
+    "wilson95_high": 1.0,
+    "meets_target": true,
+    "IPC_not_reached": 0,
+    "impurity_over_limit": 0,
+    "cooling_capacity_short": 0
+  },
+  "item5_distributions": {
+    "IPC_at_sample_percent": {
+      "p50": 0.05915454838964419,
+      "p95": 0.2898660000802617,
+      "p99": 0.4671625368600081,
+      "max": 0.6587787005285677
+    },
+    "CB_at_quench_percent": {
+      "p50": 0.8374792772645081,
+      "p95": 1.2083822095335857,
+      "p99": 1.4257605405083214,
+      "max": 1.7041193054604589
+    },
+    "IPC_reached_min": {
+      "p1": 309.55523367992447,
+      "p50": 332.197438514648,
+      "p99": 379.19187487573066
+    },
+    "impurity_limit_min": {
+      "p1": 660.5923290129095,
+      "p50": 1054.4707805564358
+    },
+    "window_min": {
+      "p1": 331.0374063922063,
+      "p50": 719.9998116302546
+    },
+    "B_at_quench_mol_passing": {
+      "p05": 98.79490922401233,
+      "p50": 99.16002469114372
+    },
+    "cooling_margin_kW": {
+      "min": 0.6173561048512932,
+      "p01": 0.9740894748920659
+    }
+  },
+  "item5_kinetics_only": {
+    "draws": 1000,
+    "passes": 1000,
+    "pass_fraction": 1.0,
+    "wilson95_low": 0.996173241514445,
+    "wilson95_high": 1.0,
+    "IPC_not_reached": 0,
+    "impurity_over_limit": 0,
+    "cooling_capacity_short": 0
+  },
+  "item5_sensitivity": [
+    {
+      "parameter": "k1f25",
+      "rho_IPC_time": -0.01966804366804367,
+      "rho_impurity_limit_time": 0.02352610752610753,
+      "rho_CB_at_quench": -0.02460834060834061,
+      "rho_cooling_margin": 0.03715101715101715
+    },
+    {
+      "parameter": "k225",
+      "rho_IPC_time": -0.6436857196857196,
+      "rho_impurity_limit_time": 0.058661098661098664,
+      "rho_CB_at_quench": -0.15986059586059587,
+      "rho_cooling_margin": -0.012155892155892157
+    },
+    {
+      "parameter": "k325",
+      "rho_IPC_time": 0.0452906972906973,
+      "rho_impurity_limit_time": -0.9238540198540198,
+      "rho_CB_at_quench": 0.8903554943554943,
+      "rho_cooling_margin": 0.011677115677115678
+    },
+    {
+      "parameter": "Ea1_J",
+      "rho_IPC_time": -0.021941565941565943,
+      "rho_impurity_limit_time": -0.01101770301770302,
+      "rho_CB_at_quench": 0.009933765933765933,
+      "rho_cooling_margin": -0.0034343314343314346
+    },
+    {
+      "parameter": "Ea2_J",
+      "rho_IPC_time": 0.20559217359217358,
+      "rho_impurity_limit_time": -0.04192930192930193,
+      "rho_CB_at_quench": 0.07060486660486662,
+      "rho_cooling_margin": 0.012153804153804156
+    },
+    {
+      "parameter": "Ea3_J",
+      "rho_IPC_time": -0.0066026946026946035,
+      "rho_impurity_limit_time": 0.3060499740499741,
+      "rho_CB_at_quench": -0.29289424089424093,
+      "rho_cooling_margin": -0.013585813585813586
+    },
+    {
+      "parameter": "Keq25",
+      "rho_IPC_time": -0.6295611175611175,
+      "rho_impurity_limit_time": 0.11579031179031181,
+      "rho_CB_at_quench": -0.21378641778641777,
+      "rho_cooling_margin": -0.04244425844425845
+    },
+    {
+      "parameter": "dH1_kJ",
+      "rho_IPC_time": -0.10944814944814946,
+      "rho_impurity_limit_time": 0.05969911169911169,
+      "rho_CB_at_quench": -0.0749093909093909,
+      "rho_cooling_margin": -0.2983789903789904
+    },
+    {
+      "parameter": "dH2_kJ",
+      "rho_IPC_time": -0.019912915912915913,
+      "rho_impurity_limit_time": 0.022801330801330805,
+      "rho_CB_at_quench": -0.02551093351093351,
+      "rho_cooling_margin": -0.9316655596655596
+    },
+    {
+      "parameter": "dH3_kJ",
+      "rho_IPC_time": -0.020326976326976328,
+      "rho_impurity_limit_time": -0.018044202044202047,
+      "rho_CB_at_quench": 0.014605526605526605,
+      "rho_cooling_margin": -0.08350925950925951
+    }
+  ],
+  "item5_constant_Keq_confirmation": {
+    "draws": 1000,
+    "seed": 20261111,
+    "passes": 999,
+    "pass_fraction": 0.999,
+    "wilson95_low": 0.9943574414020421,
+    "wilson95_high": 0.9998234536293739,
+    "meets_target": true,
+    "IPC_not_reached": 0,
+    "impurity_over_limit": 1,
+    "cooling_capacity_short": 0
+  },
+  "earliest_sample_meeting_target_min": 380.0,
+  "sample_window_min": {
+    "earliest": 380.0,
+    "latest": 520.0
+  },
+  "item6_limits": {
+    "max_concentration_SD_at_design_T_SD": 0.015,
+    "max_temperature_SD_at_design_conc_SD": 1.5,
+    "design_concentration_SD": 0.01,
+    "design_temperature_SD_C": 1.0
+  },
+  "item6_qc_delay": [
+    {
+      "extra_delay_h": 0,
+      "pass_fraction": 1.0,
+      "passes": 1000
+    },
+    {
+      "extra_delay_h": 0.5,
+      "pass_fraction": 0.997,
+      "passes": 997
+    },
+    {
+      "extra_delay_h": 1,
+      "pass_fraction": 0.995,
+      "passes": 995
+    },
+    {
+      "extra_delay_h": 2,
+      "pass_fraction": 0.983,
+      "passes": 983
+    },
+    {
+      "extra_delay_h": 3,
+      "pass_fraction": 0.955,
+      "passes": 955
+    },
+    {
+      "extra_delay_h": 4,
+      "pass_fraction": 0.89,
+      "passes": 890
+    },
+    {
+      "extra_delay_h": 6,
+      "pass_fraction": 0.698,
+      "passes": 698
+    },
+    {
+      "extra_delay_h": 8,
+      "pass_fraction": 0.518,
+      "passes": 518
+    }
+  ],
+  "item6_qc_delay_max_h": 1,
+  "item6_feed_time": [
+    {
+      "feed_min": 270.0,
+      "change_percent": -10.0,
+      "pass_fraction": 0.997,
+      "IPC_not_reached": 0,
+      "impurity_over_limit": 3,
+      "cooling_capacity_short": 0
+    },
+    {
+      "feed_min": 330.0,
+      "change_percent": 10.0,
+      "pass_fraction": 1.0,
+      "IPC_not_reached": 0,
+      "impurity_over_limit": 0,
+      "cooling_capacity_short": 0
+    }
+  ],
+  "item7_post_sample_actions": [
+    {
+      "post_sample_T_C": 22.0,
+      "action": "hold at set-point",
+      "ramp_min": 0.0,
+      "pass_fraction_on_time": 1.0,
+      "cooling_capacity_short": 0,
+      "CB_at_quench_p99": 1.4257605405083214,
+      "max_QC_delay_h_at_target": 1,
+      "pass_if_QC_late_0h": 1.0,
+      "pass_if_QC_late_0.5h": 0.997,
+      "pass_if_QC_late_1h": 0.995,
+      "pass_if_QC_late_2h": 0.983,
+      "pass_if_QC_late_3h": 0.955,
+      "pass_if_QC_late_4h": 0.89,
+      "pass_if_QC_late_6h": 0.698,
+      "pass_if_QC_late_8h": 0.518
+    },
+    {
+      "post_sample_T_C": 20.0,
+      "action": "lower set-point to 20 C over 30 min",
+      "ramp_min": 30.0,
+      "pass_fraction_on_time": 1.0,
+      "cooling_capacity_short": 0,
+      "CB_at_quench_p99": 1.3385651054214904,
+      "max_QC_delay_h_at_target": 2,
+      "pass_if_QC_late_0h": 1.0,
+      "pass_if_QC_late_0.5h": 1.0,
+      "pass_if_QC_late_1h": 0.997,
+      "pass_if_QC_late_2h": 0.993,
+      "pass_if_QC_late_3h": 0.982,
+      "pass_if_QC_late_4h": 0.963,
+      "pass_if_QC_late_6h": 0.863,
+      "pass_if_QC_late_8h": 0.707
+    },
+    {
+      "post_sample_T_C": 19.0,
+      "action": "lower set-point to 19 C over 90 min",
+      "ramp_min": 90.0,
+      "pass_fraction_on_time": 0.999,
+      "cooling_capacity_short": 1,
+      "CB_at_quench_p99": 1.3304304133242675,
+      "max_QC_delay_h_at_target": 2,
+      "pass_if_QC_late_0h": 0.999,
+      "pass_if_QC_late_0.5h": 0.999,
+      "pass_if_QC_late_1h": 0.998,
+      "pass_if_QC_late_2h": 0.993,
+      "pass_if_QC_late_3h": 0.985,
+      "pass_if_QC_late_4h": 0.971,
+      "pass_if_QC_late_6h": 0.9,
+      "pass_if_QC_late_8h": 0.777
+    },
+    {
+      "post_sample_T_C": 18.0,
+      "action": "lower set-point to 18 C over 120 min",
+      "ramp_min": 120.0,
+      "pass_fraction_on_time": 0.964,
+      "cooling_capacity_short": 36,
+      "CB_at_quench_p99": 1.3219863193952481,
+      "max_QC_delay_h_at_target": null,
+      "pass_if_QC_late_0h": 0.964,
+      "pass_if_QC_late_0.5h": 0.964,
+      "pass_if_QC_late_1h": 0.963,
+      "pass_if_QC_late_2h": 0.959,
+      "pass_if_QC_late_3h": 0.955,
+      "pass_if_QC_late_4h": 0.945,
+      "pass_if_QC_late_6h": 0.904,
+      "pass_if_QC_late_8h": 0.813
+    }
+  ],
+  "item7_recommended_post_sample": {
+    "post_sample_T_C": 20.0,
+    "action": "lower set-point to 20 C over 30 min",
+    "ramp_min": 30.0,
+    "pass_fraction_on_time": 1.0,
+    "cooling_capacity_short": 0,
+    "CB_at_quench_p99": 1.3385651054214904,
+    "max_QC_delay_h_at_target": 2,
+    "pass_if_QC_late_0h": 1.0,
+    "pass_if_QC_late_0.5h": 1.0,
+    "pass_if_QC_late_1h": 0.997,
+    "pass_if_QC_late_2h": 0.993,
+    "pass_if_QC_late_3h": 0.982,
+    "pass_if_QC_late_4h": 0.963,
+    "pass_if_QC_late_6h": 0.863,
+    "pass_if_QC_late_8h": 0.707
+  },
+  "item6_water_tolerance": [
+    {
+      "water_mol": 0.0,
+      "water_ppm_in_solvent": 0.0,
+      "effective_equivalents": 1.05,
+      "pass_fraction": 1.0,
+      "meets_target": true,
+      "IPC_not_reached": 0,
+      "impurity_over_limit": 0,
+      "cooling_capacity_short": 0
+    },
+    {
+      "water_mol": 1.0,
+      "water_ppm_in_solvent": 38.740269235731795,
+      "effective_equivalents": 1.04,
+      "pass_fraction": 1.0,
+      "meets_target": true,
+      "IPC_not_reached": 0,
+      "impurity_over_limit": 0,
+      "cooling_capacity_short": 0
+    },
+    {
+      "water_mol": 1.5,
+      "water_ppm_in_solvent": 58.110403853597695,
+      "effective_equivalents": 1.0350000000000001,
+      "pass_fraction": 0.996,
+      "meets_target": true,
+      "IPC_not_reached": 4,
+      "impurity_over_limit": 0,
+      "cooling_capacity_short": 0
+    },
+    {
+      "water_mol": 2.0,
+      "water_ppm_in_solvent": 77.48053847146359,
+      "effective_equivalents": 1.03,
+      "pass_fraction": 0.983,
+      "meets_target": false,
+      "IPC_not_reached": 17,
+      "impurity_over_limit": 0,
+      "cooling_capacity_short": 0
+    },
+    {
+      "water_mol": 3.0,
+      "water_ppm_in_solvent": 116.22080770719539,
+      "effective_equivalents": 1.02,
+      "pass_fraction": 0.917,
+      "meets_target": false,
+      "IPC_not_reached": 83,
+      "impurity_over_limit": 0,
+      "cooling_capacity_short": 0
+    },
+    {
+      "water_mol": 5.0,
+      "water_ppm_in_solvent": 193.70134617865898,
+      "effective_equivalents": 1.0,
+      "pass_fraction": 0.358,
+      "meets_target": false,
+      "IPC_not_reached": 642,
+      "impurity_over_limit": 0,
+      "cooling_capacity_short": 0
+    }
+  ],
+  "item6_property_sensitivity": [
+    {
+      "case": "base case",
+      "pass_fraction": 1.0,
+      "min_cooling_margin_kW": 0.6173561048512932,
+      "failure_reaction_peak_C": 29.28084250501199,
+      "failure_max_by_planned_end_C": 31.819400336687078,
+      "IPC_not_reached": 0,
+      "impurity_over_limit": 0,
+      "cooling_capacity_short": 0
+    },
+    {
+      "case": "UA -20 %",
+      "pass_fraction": 1.0,
+      "min_cooling_margin_kW": 0.1824822429999191,
+      "failure_reaction_peak_C": 29.822783902733086,
+      "failure_max_by_planned_end_C": 32.359049796414624,
+      "IPC_not_reached": 0,
+      "impurity_over_limit": 0,
+      "cooling_capacity_short": 0
+    },
+    {
+      "case": "UA +20 %",
+      "pass_fraction": 1.0,
+      "min_cooling_margin_kW": 1.045828203206419,
+      "failure_reaction_peak_C": 28.924367927726124,
+      "failure_max_by_planned_end_C": 31.46472483116228,
+      "IPC_not_reached": 0,
+      "impurity_over_limit": 0,
+      "cooling_capacity_short": 0
+    },
+    {
+      "case": "coolant inlet 16 C",
+      "pass_fraction": 1.0,
+      "min_cooling_margin_kW": 0.13162943680377337,
+      "failure_reaction_peak_C": 30.13380195464975,
+      "failure_max_by_planned_end_C": 32.68685459948187,
+      "IPC_not_reached": 0,
+      "impurity_over_limit": 0,
+      "cooling_capacity_short": 0
+    },
+    {
+      "case": "coolant inlet 14 C",
+      "pass_fraction": 1.0,
+      "min_cooling_margin_kW": 1.102806146478641,
+      "failure_reaction_peak_C": 28.430065782658943,
+      "failure_max_by_planned_end_C": 30.955268127426137,
+      "IPC_not_reached": 0,
+      "impurity_over_limit": 0,
+      "cooling_capacity_short": 0
+    },
+    {
+      "case": "Cp -10 %",
+      "pass_fraction": 1.0,
+      "min_cooling_margin_kW": 0.6230538755424555,
+      "failure_reaction_peak_C": 30.489541504633035,
+      "failure_max_by_planned_end_C": 33.32823552758018,
+      "IPC_not_reached": 0,
+      "impurity_over_limit": 0,
+      "cooling_capacity_short": 0
+    },
+    {
+      "case": "Cp +10 %",
+      "pass_fraction": 1.0,
+      "min_cooling_margin_kW": 0.6116583341601309,
+      "failure_reaction_peak_C": 28.301186347814355,
+      "failure_max_by_planned_end_C": 30.595434394378767,
+      "IPC_not_reached": 0,
+      "impurity_over_limit": 0,
+      "cooling_capacity_short": 0
+    },
+    {
+      "case": "Cp from literature solvent data",
+      "pass_fraction": 1.0,
+      "min_cooling_margin_kW": 0.6162431517625981,
+      "failure_reaction_peak_C": 29.07020078619098,
+      "failure_max_by_planned_end_C": 31.560652485699997,
+      "IPC_not_reached": 0,
+      "impurity_over_limit": 0,
+      "cooling_capacity_short": 0
+    },
+    {
+      "case": "density -5 %",
+      "pass_fraction": 1.0,
+      "min_cooling_margin_kW": 0.7019948435166168,
+      "failure_reaction_peak_C": 29.197001035128437,
+      "failure_max_by_planned_end_C": 31.730950710693126,
+      "IPC_not_reached": 0,
+      "impurity_over_limit": 0,
+      "cooling_capacity_short": 0
+    },
+    {
+      "case": "density +5 %",
+      "pass_fraction": 0.998,
+      "min_cooling_margin_kW": 0.540572451379637,
+      "failure_reaction_peak_C": 29.363186244785588,
+      "failure_max_by_planned_end_C": 31.906320625704694,
+      "IPC_not_reached": 0,
+      "impurity_over_limit": 2,
+      "cooling_capacity_short": 0
+    },
+    {
+      "case": "agitator power +50 %",
+      "pass_fraction": 1.0,
+      "min_cooling_margin_kW": 0.5458761048512932,
+      "failure_reaction_peak_C": 30.017065433419383,
+      "failure_max_by_planned_end_C": 33.856523212273,
+      "IPC_not_reached": 0,
+      "impurity_over_limit": 0,
+      "cooling_capacity_short": 0
+    }
+  ],
+  "item8_detection_delay": [
+    {
+      "detection_delay_min": 5.0,
+      "NaOEt_fed_percent": 51.66666666666667,
+      "reaction_peak_C": 18.373956637783206,
+      "reaction_peak_p99_C": 19.382800257590617,
+      "max_by_planned_end_C": 22.478121817921238,
+      "max_by_planned_end_p99_C": 24.237651431339216,
+      "draws_over_35C_by_planned_end": 0
+    },
+    {
+      "detection_delay_min": 15.0,
+      "NaOEt_fed_percent": 55.00000000000001,
+      "reaction_peak_C": 19.276930445955518,
+      "reaction_peak_p99_C": 20.55544791837926,
+      "max_by_planned_end_C": 23.24827270327177,
+      "max_by_planned_end_p99_C": 24.569658800225962,
+      "draws_over_35C_by_planned_end": 0
+    },
+    {
+      "detection_delay_min": 30.0,
+      "NaOEt_fed_percent": 60.0,
+      "reaction_peak_C": 20.604234615858054,
+      "reaction_peak_p99_C": 22.273731183779393,
+      "max_by_planned_end_C": 24.382149226974906,
+      "max_by_planned_end_p99_C": 26.03382571839006,
+      "draws_over_35C_by_planned_end": 0
+    },
+    {
+      "detection_delay_min": 60.0,
+      "NaOEt_fed_percent": 70.0,
+      "reaction_peak_C": 23.177273364451366,
+      "reaction_peak_p99_C": 25.575213086431756,
+      "max_by_planned_end_C": 26.57563197010685,
+      "max_by_planned_end_p99_C": 28.957502193109132,
+      "draws_over_35C_by_planned_end": 0
+    },
+    {
+      "detection_delay_min": "not detected",
+      "NaOEt_fed_percent": 100.0,
+      "reaction_peak_C": 29.28084250501199,
+      "reaction_peak_p99_C": 33.321757662629885,
+      "max_by_planned_end_C": 31.819400336687078,
+      "max_by_planned_end_p99_C": 35.878385387309876,
+      "draws_over_35C_by_planned_end": 30
+    }
+  ],
+  "campaign_calendar": {
+    "rows": [
+      {
+        "activity": "Raw material receipt and release testing (A, NaOEt, NMP, ethanol incl. Karl Fischer water)",
+        "working_days": 5.0,
+        "basis": "ICH Q7 section 7.3 requires incoming materials to be tested before use [R9]"
+      },
+      {
+        "activity": "Qualification check of the AE630 and isolation equipment",
+        "working_days": 5.0,
+        "basis": "About 5 days for installation verification after mechanical completion [R18]; ICH Q7 section 12.3 [R9]"
+      },
+      {
+        "activity": "Initial clean and cleaning verification results",
+        "working_days": 2.33,
+        "basis": "8 h clean plus 2 days for analysis of cleaning samples (planning allowance); cleaning must be verified [R10]"
+      },
+      {
+        "activity": "Production batches, reaction and isolation (serial)",
+        "working_days": 6.433202025599012,
+        "basis": "Batch steps from campaign_plan(); 24 h operation on working days"
+      },
+      {
+        "activity": "Investigation of one failed batch before the contingency batch",
+        "working_days": 5.0,
+        "basis": "Deviation investigation required by ICH Q7 section 2.5 [R9]; duration assumed"
+      },
+      {
+        "activity": "Final clean and cleaning validation analysis",
+        "working_days": 3.33,
+        "basis": "8 h clean plus 3 days analysis; C is genotoxic, so residues are held to a low limit [R11]"
+      },
+      {
+        "activity": "Release testing of the last batch",
+        "working_days": 5.0,
+        "basis": "ICH Q7 section 11 requires each batch to be tested and released [R9]; duration assumed"
+      }
+    ],
+    "working_days": 32.09320202559901,
+    "calendar_days": 44.93048283583862,
+    "available_days": 60.0,
+    "spare_days": 15.069517164161383,
+    "spare_batches": 8
+  },
+  "quench": {
+    "base_to_neutralise_mol_p50": 5.001514998153052,
+    "base_to_neutralise_mol_max": 8.691655505618922,
+    "acetic_acid_mol": 10.429986606742705,
+    "acetic_acid_kg": 0.6263206957348995,
+    "acetic_acid_L": 0.5970645335890367,
+    "adiabatic_temperature_rise_C": 0.6341341063842276,
+    "basis": "Neutralise all base with 120 % of the largest base inventory found in the confirmation draws; heat of neutralisation taken as 57 kJ/mol, an upper bound for a weak acid."
+  },
+  "campaign_calendar_overlapped": {
+    "rows": [
+      {
+        "activity": "Raw material receipt and release testing (A, NaOEt, NMP, ethanol incl. Karl Fischer water)",
+        "working_days": 5.0,
+        "basis": "ICH Q7 section 7.3 requires incoming materials to be tested before use [R9]"
+      },
+      {
+        "activity": "Qualification check of the AE630 and isolation equipment",
+        "working_days": 5.0,
+        "basis": "About 5 days for installation verification after mechanical completion [R18]; ICH Q7 section 12.3 [R9]"
+      },
+      {
+        "activity": "Initial clean and cleaning verification results",
+        "working_days": 2.33,
+        "basis": "8 h clean plus 2 days for analysis of cleaning samples (planning allowance); cleaning must be verified [R10]"
+      },
+      {
+        "activity": "Production batches, reaction and isolation (isolation overlapped with the next reaction)",
+        "working_days": 4.183202025599011,
+        "basis": "Batch steps from campaign_plan(); 24 h operation on working days"
+      },
+      {
+        "activity": "Investigation of one failed batch before the contingency batch",
+        "working_days": 5.0,
+        "basis": "Deviation investigation required by ICH Q7 section 2.5 [R9]; duration assumed"
+      },
+      {
+        "activity": "Final clean and cleaning validation analysis",
+        "working_days": 3.33,
+        "basis": "8 h clean plus 3 days analysis; C is genotoxic, so residues are held to a low limit [R11]"
+      },
+      {
+        "activity": "Release testing of the last batch",
+        "working_days": 5.0,
+        "basis": "ICH Q7 section 11 requires each batch to be tested and released [R9]; duration assumed"
+      }
+    ],
+    "working_days": 29.843202025599012,
+    "calendar_days": 41.78048283583862,
+    "available_days": 60.0,
+    "spare_days": 18.21951716416138,
+    "spare_batches": 10
+  },
+  "worst_case": {
+    "assumptions": {
+      "recovery": 0.75,
+      "failed_batches": 1,
+      "stage_minutes": {
+        "Separation": 480.0,
+        "Drying and handling": 1470.0
+      }
+    },
+    "plan": {
+      "B_mol_per_batch_basis": 98.79490922401233,
+      "B_kg_in_solution": 18.132724771760554,
+      "overall_recovery": 0.75,
+      "contingency_batches_used": 1,
+      "isolated_kg_per_batch": 13.599543578820416,
+      "batches_needed_for_56kg": 5,
+      "batches_planned": 5,
+      "validation_batches_counted": 3,
+      "contingency_batches": 1,
+      "batches_scheduled": 6,
+      "isolated_kg_planned": 67.99771789410208,
+      "batch_hours": 50.87936972287525,
+      "campaign_hours": 369.2762183372515,
+      "campaign_days": 15.38650909738548,
+      "fits_60_days": true,
+      "minimum_recovery_for_planned_batches": 0.6176677879897343,
+      "operations_allowances": {
+        "line_checks_min": 30.0,
+        "solvent_fill_flow_L_min": 10.0,
+        "charge_A_min": 30.0,
+        "dissolve_min": 30.0,
+        "routine_clean_min": 285.0,
+        "qualification_h": 48.0,
+        "initial_clean_h": 8.0,
+        "final_clean_h": 8.0,
+        "contingency_batches": 1,
+        "target_kg": 56.0,
+        "available_days": 60.0,
+        "validation_batches": 3
+      }
+    },
+    "calendar_serial": {
+      "rows": [
+        {
+          "activity": "Raw material receipt and release testing (A, NaOEt, NMP, ethanol incl. Karl Fischer water)",
+          "working_days": 5.0,
+          "basis": "ICH Q7 section 7.3 requires incoming materials to be tested before use [R9]"
+        },
+        {
+          "activity": "Qualification check of the AE630 and isolation equipment",
+          "working_days": 5.0,
+          "basis": "About 5 days for installation verification after mechanical completion [R18]; ICH Q7 section 12.3 [R9]"
+        },
+        {
+          "activity": "Initial clean and cleaning verification results",
+          "working_days": 2.33,
+          "basis": "8 h clean plus 2 days for analysis of cleaning samples (planning allowance); cleaning must be verified [R10]"
+        },
+        {
+          "activity": "Production batches, reaction and isolation (serial)",
+          "working_days": 12.719842430718813,
+          "basis": "Batch steps from campaign_plan(); 24 h operation on working days"
+        },
+        {
+          "activity": "Investigation of one failed batch before the contingency batch",
+          "working_days": 5.0,
+          "basis": "Deviation investigation required by ICH Q7 section 2.5 [R9]; duration assumed"
+        },
+        {
+          "activity": "Final clean and cleaning validation analysis",
+          "working_days": 3.33,
+          "basis": "8 h clean plus 3 days analysis; C is genotoxic, so residues are held to a low limit [R11]"
+        },
+        {
+          "activity": "Release testing of the last batch",
+          "working_days": 5.0,
+          "basis": "ICH Q7 section 11 requires each batch to be tested and released [R9]; duration assumed"
+        }
+      ],
+      "working_days": 38.37984243071881,
+      "calendar_days": 53.73177940300634,
+      "available_days": 60.0,
+      "spare_days": 6.2682205969936575,
+      "spare_batches": 2
+    },
+    "calendar_overlapped": {
+      "rows": [
+        {
+          "activity": "Raw material receipt and release testing (A, NaOEt, NMP, ethanol incl. Karl Fischer water)",
+          "working_days": 5.0,
+          "basis": "ICH Q7 section 7.3 requires incoming materials to be tested before use [R9]"
+        },
+        {
+          "activity": "Qualification check of the AE630 and isolation equipment",
+          "working_days": 5.0,
+          "basis": "About 5 days for installation verification after mechanical completion [R18]; ICH Q7 section 12.3 [R9]"
+        },
+        {
+          "activity": "Initial clean and cleaning verification results",
+          "working_days": 2.33,
+          "basis": "8 h clean plus 2 days for analysis of cleaning samples (planning allowance); cleaning must be verified [R10]"
+        },
+        {
+          "activity": "Production batches, reaction and isolation (isolation overlapped with the next reaction)",
+          "working_days": 9.099140405119803,
+          "basis": "Batch steps from campaign_plan(); 24 h operation on working days"
+        },
+        {
+          "activity": "Investigation of one failed batch before the contingency batch",
+          "working_days": 5.0,
+          "basis": "Deviation investigation required by ICH Q7 section 2.5 [R9]; duration assumed"
+        },
+        {
+          "activity": "Final clean and cleaning validation analysis",
+          "working_days": 3.33,
+          "basis": "8 h clean plus 3 days analysis; C is genotoxic, so residues are held to a low limit [R11]"
+        },
+        {
+          "activity": "Release testing of the last batch",
+          "working_days": 5.0,
+          "basis": "ICH Q7 section 11 requires each batch to be tested and released [R9]; duration assumed"
+        }
+      ],
+      "working_days": 34.7591404051198,
+      "calendar_days": 48.66279656716772,
+      "available_days": 60.0,
+      "spare_days": 11.337203432832283,
+      "spare_batches": 3
+    },
+    "extra_failure": {
+      "calendar_days_serial": 63.69974263684073,
+      "calendar_days_overlapped": 57.6169632338344
+    }
+  },
+  "item8_nominal": {
+    "brief_15C_jacket_until_failure": {
+      "T_at_failure": 17.47430955777261,
+      "T_at_feed_end": 28.78351386531831,
+      "reaction_peak": 29.28084250501199,
+      "reaction_peak_time": 319.0,
+      "max_by_planned_end": 31.819400336687078,
+      "T_at_planned_end": 31.819400336687078,
+      "hours_to_35C": 12.457695460111703,
+      "max_24h": 40.09012520219667
+    },
+    "controlled_at_setpoint_until_failure": {
+      "T_at_failure": 22.0,
+      "T_at_feed_end": 32.85319863760983,
+      "reaction_peak": 33.263989166162915,
+      "reaction_peak_time": 316.0,
+      "max_by_planned_end": 35.84839611469258,
+      "T_at_planned_end": 35.84839611469258,
+      "hours_to_35C": 5.469366767113576,
+      "max_24h": 44.08115762839954
+    },
+    "no_agitator_heat": {
+      "T_at_failure": 17.20220268831584,
+      "T_at_feed_end": 27.13053054538595,
+      "reaction_peak": 27.94421953382779,
+      "reaction_peak_time": 1440.0,
+      "max_by_planned_end": 27.751076640473258,
+      "T_at_planned_end": 27.751076640473258,
+      "hours_to_35C": Infinity,
+      "max_24h": 27.94421953382779
+    },
+    "feed_stopped_15min_after_failure": {
+      "T_at_failure": 17.47430955777261,
+      "T_at_feed_end": 18.829121488924304,
+      "reaction_peak": 19.276930445955518,
+      "reaction_peak_time": 176.0,
+      "max_by_planned_end": 23.24827270327177,
+      "T_at_planned_end": 23.24827270327177,
+      "hours_to_35C": Infinity,
+      "max_24h": 32.057287814586275
+    }
+  },
+  "item8_timing": [
+    {
+      "failure_fraction_of_feed": 0.0,
+      "failure_min": 0.0,
+      "T_at_failure_C": 21.999745485103663,
+      "reaction_peak_C": 45.0186378165732,
+      "max_by_planned_end_C": 47.70757503686508,
+      "hours_to_35C": 2.4689705737989986
+    },
+    {
+      "failure_fraction_of_feed": 0.25,
+      "failure_min": 75.0,
+      "T_at_failure_C": 17.79811038078474,
+      "reaction_peak_C": 35.68212591427984,
+      "max_by_planned_end_C": 38.28777779897789,
+      "hours_to_35C": 3.6104640217934265
+    },
+    {
+      "failure_fraction_of_feed": 0.5,
+      "failure_min": 150.0,
+      "T_at_failure_C": 17.47430955777261,
+      "reaction_peak_C": 29.28084250501199,
+      "max_by_planned_end_C": 31.819400336687078,
+      "hours_to_35C": 12.457695460111703
+    },
+    {
+      "failure_fraction_of_feed": 0.75,
+      "failure_min": 225.0,
+      "T_at_failure_C": 17.289467355764394,
+      "reaction_peak_C": 23.14915640767897,
+      "max_by_planned_end_C": 25.641289500455994,
+      "hours_to_35C": Infinity
+    },
+    {
+      "failure_fraction_of_feed": 1.0,
+      "failure_min": 300.0,
+      "T_at_failure_C": 16.736910479907266,
+      "reaction_peak_C": 17.59646284393614,
+      "max_by_planned_end_C": 22.0,
+      "hours_to_35C": Infinity
+    }
+  ],
+  "item8_monte_carlo": {
+    "T_at_failure": {
+      "p50": 17.481538088909083,
+      "p95": 17.924573895953248,
+      "p99": 18.182196086316093,
+      "max": 18.422038191350087,
+      "min": 16.912059847157156
+    },
+    "T_at_feed_end": {
+      "p50": 28.819124360340982,
+      "p95": 31.302521322823676,
+      "p99": 32.703562667789356,
+      "max": 33.967398106375356,
+      "min": 25.53306135419508
+    },
+    "reaction_peak": {
+      "p50": 29.328748796690743,
+      "p95": 31.905051583920713,
+      "p99": 33.321757662629885,
+      "max": 35.043083147435986,
+      "min": 25.83117008956719
+    },
+    "max_by_planned_end": {
+      "p50": 31.86910341883116,
+      "p95": 34.42223843529174,
+      "p99": 35.878385387309876,
+      "max": 37.55737495275185,
+      "min": 28.39762565705037
+    },
+    "hours_to_35C": {
+      "p50": 12.36164176844855,
+      "p95": 15.937462659046913,
+      "p99": 17.202070585591382,
+      "max": 18.535070253788987,
+      "min": 3.0282790147628247
+    },
+    "draws": 1000,
+    "reaction_peak_over_35C": 1,
+    "over_35C_by_planned_end": 30
+  },
+  "item2_vessels": [
+    {
+      "vessel": "AE400",
+      "tank_diameter_m": 0.771,
+      "min_volume_L": 107.0,
+      "max_volume_L": 564.0,
+      "initial_volume_L": 423.6548965635887,
+      "final_volume_L": 531.3376611221023,
+      "initial_fill_percent": 75.11611641198381,
+      "final_fill_percent": 94.20880516349331,
+      "above_minimum": true,
+      "within_75_percent": false,
+      "suitable": false
+    },
+    {
+      "vessel": "AE630",
+      "tank_diameter_m": 0.966,
+      "min_volume_L": 209.0,
+      "max_volume_L": 912.0,
+      "initial_volume_L": 423.6548965635887,
+      "final_volume_L": 531.3376611221023,
+      "initial_fill_percent": 46.45338778109525,
+      "final_fill_percent": 58.260708456370864,
+      "above_minimum": true,
+      "within_75_percent": true,
+      "suitable": true
+    },
+    {
+      "vessel": "AE1000",
+      "tank_diameter_m": 1.163,
+      "min_volume_L": 363.0,
+      "max_volume_L": 1574.0,
+      "initial_volume_L": 423.6548965635887,
+      "final_volume_L": 531.3376611221023,
+      "initial_fill_percent": 26.915812996416054,
+      "final_fill_percent": 33.75715763164563,
+      "above_minimum": true,
+      "within_75_percent": true,
+      "suitable": true
+    }
+  ],
+  "item3_dynochem_min_feed": {
+    "initial_fill": {
+      "volume_L": 423.6549,
+      "UA_W_K": 495.854,
+      "min_feed_min": 92.26506189321857
+    },
+    "final_fill": {
+      "volume_L": 531.3377,
+      "UA_W_K": 589.372,
+      "min_feed_min": 77.62499745491813
+    }
+  },
+  "item3_python_min_feed_min": 120.0,
+  "item3_mixing": {
+    "bulk_mixing_time_s": 7.8762,
+    "deprotonation_half_life_s": 1.162094920335836,
+    "ring_closure_half_life_s": 49.26795007399292,
+    "impurity_half_life_in_feed_plume_s": 15681.71731714798,
+    "Da_deprotonation": 6.777587494938746,
+    "Da_impurity_in_plume": 0.0005022536652530628,
+    "feed_concentration_mol_L": 0.9750864071004063,
+    "B_concentration_end_mol_L": 0.18821757952192736,
+    "conclusion": "Deprotonation (half-life about 1 s) is faster than bulk mixing (about 8 s), so the feed should enter sub-surface near the impeller. Impurity formation is roughly 1000 times slower than mixing even at the full feed concentration, so local excess NaOEt in the feed plume cannot form measurable C."
+  },
+  "item3_prefeed_cooling_min": 9.628417260305206,
+  "isolation": {
+    "source": "C:\\Users\\rober\\OneDrive - University College Dublin\\3rd Year \u2013 Chemical Engineering\\THIRD YEAR FIRST SEMESTER\\CHEN30010-Chemical & Bioprocess Reaction Engineering\\Group6\\03_Complete_Code\\data\\Isolation spreadsheet.xlsx",
+    "transfer_flow_L_min": 10.0,
+    "stopping_allowance_min": 30.0,
+    "stages": [
+      {
+        "name": "Stopping and transfer",
+        "loss_fraction": 0.01,
+        "minutes": 83.1337661122102,
+        "basis": "30 min quench allowance plus calculated transfer time; 1 % hold-up assumed (equipment hold-up, ICH Q7 Q&A R30)"
+      },
+      {
+        "name": "Separation",
+        "loss_fraction": 0.115,
+        "minutes": 240.0,
+        "basis": "Set so that overall recovery equals 85 %, the median isolated yield of eight published examples of this lactamisation (US 9,908,881 B2, R14). Mother-liquor loss is the largest loss in a crystallisation."
+      },
+      {
+        "name": "Washing",
+        "loss_fraction": 0.02,
+        "minutes": 60.0,
+        "basis": "Planning allowance; wash conditions remain undefined"
+      },
+      {
+        "name": "Drying and handling",
+        "loss_fraction": 0.01,
+        "minutes": 510.0,
+        "basis": "8 h drying plus 30 min packaging; product loss assumed"
+      }
+    ],
+    "overall_recovery": 0.8500407299999999,
+    "spreadsheet_B_at_QC_mol": 99.1578,
+    "spreadsheet_batches": 4.0
+  },
+  "campaign": {
+    "B_mol_per_batch_basis": 98.79490922401233,
+    "B_kg_in_solution": 18.132724771760554,
+    "overall_recovery": 0.8500407299999999,
+    "contingency_batches_used": 1,
+    "isolated_kg_per_batch": 15.413554601876422,
+    "batches_needed_for_56kg": 4,
+    "batches_planned": 4,
+    "validation_batches_counted": 3,
+    "contingency_batches": 1,
+    "batches_scheduled": 5,
+    "isolated_kg_planned": 61.65421840750569,
+    "batch_hours": 30.879369722875257,
+    "campaign_hours": 218.3968486143763,
+    "campaign_days": 9.099868692265678,
+    "fits_60_days": true,
+    "minimum_recovery_for_planned_batches": 0.7720847349871678,
+    "steps": [
+      {
+        "step": "Line checks and set-up",
+        "minutes": 30.0,
+        "equipment": "reactor"
+      },
+      {
+        "step": "Charge 400 L solvent",
+        "minutes": 40.0,
+        "equipment": "reactor"
+      },
+      {
+        "step": "Charge 22 kg A and dissolve",
+        "minutes": 60.0,
+        "equipment": "reactor"
+      },
+      {
+        "step": "Cool charge 25 -> 22 C",
+        "minutes": 9.628417260305206,
+        "equipment": "reactor"
+      },
+      {
+        "step": "NaOEt feed",
+        "minutes": 300.0,
+        "equipment": "reactor"
+      },
+      {
+        "step": "Hold to IPC sample",
+        "minutes": 130.0,
+        "equipment": "reactor"
+      },
+      {
+        "step": "Hold for QC result",
+        "minutes": 105.0,
+        "equipment": "reactor"
+      },
+      {
+        "step": "Quench (neutralise base)",
+        "minutes": 30.0,
+        "equipment": "reactor"
+      },
+      {
+        "step": "Transfer to isolation",
+        "minutes": 53.13376611221023,
+        "equipment": "reactor"
+      },
+      {
+        "step": "Reactor routine clean",
+        "minutes": 285.0,
+        "equipment": "reactor"
+      },
+      {
+        "step": "Separation",
+        "minutes": 240.0,
+        "equipment": "isolation"
+      },
+      {
+        "step": "Washing",
+        "minutes": 60.0,
+        "equipment": "isolation"
+      },
+      {
+        "step": "Drying and handling",
+        "minutes": 510.0,
+        "equipment": "isolation"
+      }
+    ],
+    "recovery_sensitivity": [
+      {
+        "recovery": 0.75,
+        "kg_per_batch": 13.599543578820416,
+        "batches_needed": 5,
+        "campaign_days": 10.386509097385481
+      },
+      {
+        "recovery": 0.8,
+        "kg_per_batch": 14.506179817408444,
+        "batches_needed": 4,
+        "campaign_days": 9.099868692265678
+      },
+      {
+        "recovery": 0.85,
+        "kg_per_batch": 15.41281605599647,
+        "batches_needed": 4,
+        "campaign_days": 9.099868692265678
+      },
+      {
+        "recovery": 0.9,
+        "kg_per_batch": 16.319452294584497,
+        "batches_needed": 4,
+        "campaign_days": 9.099868692265678
+      },
+      {
+        "recovery": 0.8500407299999999,
+        "kg_per_batch": 15.413554601876422,
+        "batches_needed": 4,
+        "campaign_days": 9.099868692265678
+      },
+      {
+        "recovery": 0.95,
+        "kg_per_batch": 17.226088533172526,
+        "batches_needed": 4,
+        "campaign_days": 9.099868692265678
+      },
+      {
+        "recovery": 0.97,
+        "kg_per_batch": 17.588743028607738,
+        "batches_needed": 4,
+        "campaign_days": 9.099868692265678
+      }
+    ],
+    "operations_allowances": {
+      "line_checks_min": 30.0,
+      "solvent_fill_flow_L_min": 10.0,
+      "charge_A_min": 30.0,
+      "dissolve_min": 30.0,
+      "routine_clean_min": 285.0,
+      "qualification_h": 48.0,
+      "initial_clean_h": 8.0,
+      "final_clean_h": 8.0,
+      "contingency_batches": 1,
+      "target_kg": 56.0,
+      "available_days": 60.0,
+      "validation_batches": 3
+    }
+  },
+  "verification": {
+    "stoichiometric_mass_residual_g_mol": 1.4210854715202004e-14,
+    "fast_vs_reference_max_species_error_mol": 1.379539966528398e-05,
+    "fast_vs_reference_max_IPC_time_error_min": 0.004835046988262093,
+    "fast_vs_reference_max_failure_T_error_C": 8.698294302789122e-05,
+    "reference_energy_balance_max_residual_kJ": 1.4836441550869495e-06,
+    "reference_sodium_balance_mol": 3.979039320256561e-13,
+    "reference_chlorine_balance_mol": 2.8421709430404007e-13,
+    "reference_organic_balance_mol": 2.1316282072803006e-13,
+    "reference_total_mass_balance_kg": 9.778844400898379e-13,
+    "adiabatic_rise_error_C": 0.0001370439809278423,
+    "adiabatic_final_T_C": 39.51985756759164,
+    "prefeed_cooling_analytical_min": 9.628417260305206,
+    "prefeed_cooling_numerical_error_min": 6.579981004506408e-11,
+    "IPC_analyte_max_increase_percent": 2.0872268141587102e-11,
+    "tolerance_change_IPC_time_min": 0.0001794164041939439,
+    "tolerance_change_impurity_time_min": 0.0009021318774102838,
+    "tolerance_change_cooling_margin_kW": 3.2288852365169873e-06,
+    "first_order_max_error_mol": 6.140367783835643e-05,
+    "second_order_max_error_mol": 4.114324449355777e-06,
+    "equilibrium_constant_reproduced": 22.00000000006988,
+    "water_pH": 7.000000010555583,
+    "all_passed": true
+  },
+  "runtime": {
+    "compute_seconds": 48.8,
+    "steps": {
+      "verification, condition scan and recipe screen": 22.04,
+      "studies of the selected recipe": 26.36
+    },
+    "workers": 12,
+    "quick": false,
+    "mode": "full",
+    "note": "Computation only; writing tables, figures and reports is excluded (Tutorial 3)."
+  },
+  "environment": {
+    "python": "3.14.7",
+    "numpy": "2.5.4",
+    "scipy": "1.18.1",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "cpu_count": 12
+  }
+}
