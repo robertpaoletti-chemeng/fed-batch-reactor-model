@@ -16,6 +16,16 @@ Python model of a fed-batch reactor making 56 kg of a drug intermediate by a bas
 
 **Team:** Robert Paoletti, Edurne Gurrutxaga Izquierdo, Paolo Ozella and Thomas Phelan. Third-year Reaction Engineering project, University College Dublin, autumn 2026.
 
+## My role
+
+I led the modelling and did most of the writing-up:
+
+- **Code:** developed about 90% of it, with AI assistance, and put together every submitted version. This covers the reactor model, recipe selection, Monte Carlo batches and cooling failure study
+- **Dynochem and isolation:** prepared the Dynochem heat transfer data and built the isolation spreadsheet
+- **Report:** wrote the first eight drafts, and was responsible for Sections 1, 2, 3, 5 and 12 and the appendices in the final version
+
+My teammates' contributions are listed in Table 17 of the [team report](report/team_report.pdf).
+
 **Use of AI:** the code was written with help from Claude and ChatGPT, using the team's inputs, equations and assumptions. The report lists how each tool was used and how the output was checked.
 
 ---
