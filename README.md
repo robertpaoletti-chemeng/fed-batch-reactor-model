@@ -1,6 +1,16 @@
 # Fed-batch reactor model for a pharmaceutical reaction
 
-Python model of a fed-batch reactor making 56 kg of a drug intermediate. It chooses the operating recipe, tests it with 1,000 Monte Carlo batches and checks what happens if the cooling fails.
+Python model of a fed-batch reactor making 56 kg of a drug intermediate by a base-promoted ring closure. It picks the reactor and operating recipe, tests the recipe with 1,000 Monte Carlo batches, and checks what happens if the cooling fails.
+
+## Key results
+
+| | |
+|---|---|
+| **Recipe** | 22 °C, 1.05 equivalents of sodium ethoxide, fed over 300 minutes |
+| **Reactor** | 630 L glass-lined vessel, 58% full at the end of the feed |
+| **Robustness** | 1,000 of 1,000 simulated batches met the purity and temperature limits |
+| **Safety** | Cooling failure at half feed peaks at 29 °C, against a 35 °C limit |
+| **Campaign** | About 45 days, inside the 60-day window |
 
 ![Cooling failure](results/cooling_failure.png)
 
@@ -10,51 +20,33 @@ Python model of a fed-batch reactor making 56 kg of a drug intermediate. It choo
 
 ---
 
+## Project structure
 
-## How to run (one command)
-
-Install Python 3.10 or newer, then `pip install -r requirements.txt` (NumPy, SciPy, Matplotlib). From this folder, run **`python run_all.py`**. This single command:
-- checks the numerics against an independent solver and against exact solutions
-- screens candidate recipes and selects one
-- runs every study for brief items 4–8, plus the equipment, quench and campaign calculations for items 2–3
-- writes all tables, figures, `RESULTS_SUMMARY.md` and `OPERATOR_INSTRUCTIONS.md` to `results/`.
-
-**`python run_all.py --main`** produces the main results for the selected recipe without repeating the recipe screen. On a two-core computer:
-- the main results take about 27 s of computation, which meets the Tutorial 3 aim of about 30 s
-- the full run takes about 45 s.
-
-Run times exclude writing tables and figures, as Tutorial 3 specifies, and are shorter on computers with more cores. `python run_all.py --quick` uses fewer Monte Carlo draws and is for testing only.
-
-### Running from VS Code on Windows
-
-Open this folder in VS Code (File > Open Folder), open a terminal (Terminal > New Terminal) and type:
-
-```
-py -m pip install -r requirements.txt
-py run_all.py --main
-py run_all.py
-```
-
-If `py` is not recognised, use `python` instead. The first command is needed only once. Results appear in the `results` folder; open `results/RESULTS_SUMMARY.md` first.
-
-## Files
-
-| File | What it does |
+| Path | What it holds |
 |---|---|
-| `run_all.py` | The single entry point: runs everything in order and writes `results/` |
-| `model.py` | Chemistry, material and energy balances, Dynochem heat transfer, a fast batch solver and an independent reference solver |
-| `studies.py` | Brief items 4–8: condition scan, uncertainty screen, recipe selection, confirmation, parameter sensitivity, tolerance sweep, QC delay, post-sample action, water tolerance, property and utility sensitivity, cooling failure and detection delay |
-| `equipment_campaign.py` | Vessel selection, Dynochem minimum feed time, mixing check, pre-feed cooling, isolation spreadsheet reader, campaign plan and GMP calendar |
-| `verification.py` | Numerical checks; the run stops if any check fails |
-| `plots.py` | All figures for the report |
-| `report.py` | Writes `RESULTS_SUMMARY.md` and `OPERATOR_INSTRUCTIONS.md` from the run's numbers |
-| `INPUTS_AND_SOURCES.md` | Every input value, its source and the reason for the choice |
-| `REFERENCES.md` | Reference list [R1]–[R38] used in the code and the results |
-| `METHOD_AND_DECISIONS.md` | Plain-language explanation of how the recipe and sample time were chosen, what "best" means, how the solver works, and why the campaign numbers are what they are |
-| `data/` | `Isolation spreadsheet.xlsx` (read by the code). The native Dynochem files are not included |
-| `report/` | Team report |
+| `src/run_all.py` | Runs everything in order and writes `results/` |
+| `src/model.py` | Chemistry, material and energy balances, heat transfer and the batch solver |
+| `src/studies.py` | Recipe screening, Monte Carlo batches, sensitivity and cooling failure studies |
+| `src/equipment_campaign.py` | Vessel choice, mixing check, isolation and campaign plan |
+| `src/verification.py` | Checks against exact solutions and a separate solver |
+| `src/plots.py`, `src/report.py` | Figures and written summaries |
+| `data/` | Isolation spreadsheet read by the code. The native Dynochem files are not included |
+| `docs/` | Method, inputs with their sources, and references |
+| `report/team_report.pdf` | Full team report |
+| `results/` | Figures, tables, results summary and operator instructions |
 
-## Method in brief
+## Getting started
+
+Needs Python 3.10 or newer. From this folder:
+
+```
+pip install -r requirements.txt
+python src/run_all.py --main
+```
+
+`--main` takes about 30 seconds. Leave it out to repeat the full recipe screen as well.
+
+## Method
 
 - **Chemistry.** Three reactions are modelled:
   - R1: A + NaOEt ⇌ A-salt + EtOH (reversible; the reverse reaction includes ethanol)
@@ -62,8 +54,8 @@ If `py` is not recognised, use `python` instead. The first command is needed onl
   - R3: B + NaOEt → C-salt
 
   Rate constants follow Arrhenius from 25 °C. Keq changes with temperature by van't Hoff, using ΔH1 = −51 kJ/mol. The alternative, a constant Keq = 22, is reported as a sensitivity. All eight species are tracked, including NMP and ethanol. Volume is calculated as total mass divided by solution density.
-- **Normal operation.** The reactor temperature is controlled (prescribed), as in Tutorial 3. At every instant the code checks that a jacket at 15 °C could remove the heat. UA is interpolated between the Dynochem 2.1.1 values at the initial and final fills, and warming of the coolant along the jacket is included.
-- **Cooling failure (item 8).** Following the brief, the jacket runs at 15 °C from the start. Cooling is lost when half the NaOEt has been fed, then the full energy balance applies with the feed and agitator still running. The code reports three things:
+- **Normal operation.** The reactor temperature is controlled (prescribed). At every instant the code checks that a jacket at 15 °C could remove the heat. UA is interpolated between the Dynochem 2.1.1 values at the initial and final fills, and warming of the coolant along the jacket is included.
+- **Cooling failure.** The jacket runs at 15 °C from the start. Cooling is lost when half the NaOEt has been fed, then the full energy balance applies with the feed and agitator still running. The code reports three things:
   - the maximum temperature caused by the reaction
   - the maximum temperature by the planned quench time
   - how long it takes the agitator heat to reach 35 °C (there is no heat loss to the room)
@@ -88,7 +80,6 @@ If `py` is not recognised, use `python` instead. The first command is needed onl
 
 ## Main assumptions
 
-The full list is in `results/RESULTS_SUMMARY.md`. Every input, its source and the reason for the choice are in `INPUTS_AND_SOURCES.md`. The most important are:
 - the solution density and Cp are those of the solvent (as in Dynochem)
 - the reverse deprotonation is first order in ethanol
 - the parameter uncertainties are independent
