@@ -20,7 +20,7 @@ Python model of a fed-batch reactor making 56 kg of a drug intermediate by a bas
 
 I led the modelling and did most of the writing-up:
 
-- **Code:** developed about 90% of it, with AI assistance, and put together every submitted version. This covers the reactor model, recipe selection, Monte Carlo batches and cooling failure study
+- **Code:** developed 90% of it, with AI assistance, and put together every submitted version. This covers the reactor model, recipe selection, Monte Carlo batches and cooling failure study
 - **Dynochem and isolation:** prepared the Dynochem heat transfer data and built the isolation spreadsheet
 - **Report:** wrote the first eight drafts, and was responsible for Sections 1, 2, 3, 5 and 12 and the appendices in the final version
 
